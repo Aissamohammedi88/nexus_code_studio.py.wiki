@@ -1,4 +1,4 @@
-Welcome to the nexus_code_studio.py wiki!
+# ## [text](uhttps://www.patreon.com/AissaMohammediDgk/posts/nekyll-le-suisse-171562192rl))Welcome to the nexus_code_studio.py wiki!
 
 # 📚 NEXUS CODE STUDIO — Wiki Officiel
 
